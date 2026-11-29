@@ -1,0 +1,9 @@
+[project]
+name = "basedanao"
+version = "0.1.0"
+description = "贝大脑（贝叶藏经，中枢有脑）"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
