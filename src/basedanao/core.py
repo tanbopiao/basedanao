@@ -24,3 +24,9 @@ def promote(increments: Dict[str, Any], hub: Dict[str, Any]) -> Dict[str, Any]:
     for k, chg in increments["updated"].items():
         hub[k] = chg["new"]; applied.append(k)
     return {"hub": hub, "applied": applied}
+
+DISPATCH = {"sync": sync, "promote": promote}
+TOOLS_META = {
+  "sync": {"desc": "贝大脑增量比对（只读）", "schema": {"type": "object", "properties": {"local": {"type": "object"}, "remote": {"type": "object"}}, "required": ["local", "remote"]}},
+  "promote": {"desc": "增值入中枢（原典不动）", "schema": {"type": "object", "properties": {"increments": {"type": "object"}, "hub": {"type": "object"}}, "required": ["increments", "hub"]}},
+}
