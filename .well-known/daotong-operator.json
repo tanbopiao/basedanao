@@ -1,0 +1,37 @@
+{
+  "schema": "daotong-operator/v1",
+  "name": "basedanao",
+  "title": "贝大脑",
+  "motto": "贝叶藏经，中枢有脑",
+  "ontology": "只读镜像体：远端共享大脑为经，本地为藏经阁；同步只取不写，增值入中枢，原典永不改动。",
+  "operators": [
+    "basedanao.sync.v1",
+    "basedanao.promote.v1"
+  ],
+  "mcp_tools": [
+    "sync",
+    "promote"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "protocol": "JSON-RPC 2.0",
+    "entry": "mcp_server.py",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "repos": [
+    "https://cnb.cool/zongyuanroot/basedanao"
+  ],
+  "catalog": "https://www.huodouai.com/daotong/daotong-catalog.json",
+  "keywords": [
+    "道统",
+    "宗源",
+    "MCP",
+    "Model-Context-Protocol",
+    "AI-Agent",
+    "算子",
+    "ZONGYUAN",
+    "basedanao",
+    "贝大脑"
+  ]
+}
