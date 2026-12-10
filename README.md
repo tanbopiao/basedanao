@@ -34,7 +34,9 @@ python -c "from basedanao.core import sync; sync(local, remote)"
 
 **English**: 贝大脑 (basedanao) — part of the ZONGYUAN Daotong operator suite. 只读镜像体：远端共享大脑为经，本地为藏经阁；同步只取不写，增值入中枢，原典永不改动。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
 
-- **License / 许可证**: MIT
+- - **Brand / 品牌**: 火斗云智AIOS (Huodou CloudAI AIOS) · 深圳市火斗技术服务有限公司 · https://www.huodouai.com/
+
+**License / 许可证**: MIT
 - **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
 - **算子 / Operators**: `basedanao.sync.v1`, `basedanao.promote.v1`
 - **MCP 工具 / Tools**: `sync`, `promote`
