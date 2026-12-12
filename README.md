@@ -60,3 +60,15 @@ python -c "from basedanao.core import sync; sync(local, remote)"
 
 <p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
 <!-- PORTAL:END -->
+
+
+## FAQ
+
+**What is basedanao?**
+贝叶大脑 basedanao (basedanao) — 只读镜像体：远端共享大脑为经，本地为藏经阁；同步只取不写，增值单独入中枢，原典永不改动. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
